@@ -54,4 +54,4 @@ userStore.idに値がなければ、そのまま遷移します。
 
 ⑤ 内容が入力され、値が削除されると表示されます。
 
-⑥userStore.idに値がある場合、「article」にある「id」と「userStore.id」が同じ値のとき、①、②に値を表示
+⑥userStore.idに値がある場合、「article」にある「id」と「userStore.id」が同じ値のとき、①、②に値を表示します。
